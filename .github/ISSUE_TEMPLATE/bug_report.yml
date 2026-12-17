@@ -1,2 +1,41 @@
 name: Bug 反馈
- description: 提交使用久安编辑器时遇到的问题
+description: 提交使用久安编辑器时遇到的问题
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量描述清楚问题出现的页面、操作步骤和现象，方便定位。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述
+      description: 出现了什么问题？
+      placeholder: 例如：在内存搜索页点击保存项，弹窗显示异常
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+        3. 出现 ...
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      placeholder: 例如 0.5.112-cpp (build 147)
+  - type: input
+    id: device
+    attributes:
+      label: 机型与系统
+      placeholder: 例如 一加 PKR110 / Android 15
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 截图、日志或其他补充说明
